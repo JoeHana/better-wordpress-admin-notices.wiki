@@ -8,6 +8,8 @@ Especially in the case where a user uses 10-15 3rd party plugins it happens pret
 
 This approach will allow more freedom in utilizing admin notices, and offer finally a more smooth user experience
 
+![](https://i.imgur.com/EI5EKCi.png)
+
 **Key Features**
 * All Notifications in a scrollable panel
 * Live and in Real-time
